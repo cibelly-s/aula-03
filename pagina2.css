@@ -1,0 +1,19 @@
+/*psedoclasse é uma  palavra-chave adicionada a seletores que especifica um estado especial do elemento selecionado*/
+.caixa{
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    width: 250px;
+    height: 250px;
+}
+.caixa:hover{ /*Muda o comportamento( de alguma coisa) quando a seta entra em "contato" com ele (passa o mouse em cima)*/
+    background-color: brown;
+    width: 300px;
+    height: 300px;
+}
+div > p{
+    display: none;
+}
+div:hover > p{
+    display: inline;
+    color: brown;
+}

@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+
+body{
+
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    /*Altera as fontes*/
+}
+h1, h2{ /*Lista de seletores*/
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#auau{
+    text-align: center;
+}
+.box1{
+    background-color: rgb(255, 245, 159);
+    color: rgb(129, 84, 0);
+    width: 300px;
+    height: 250px;
+   margin-left: 500px;
+   padding: 50px;
+   font-family: "Noto Sans KR", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 300;
+   font-style: normal;
+}
+.box2{
+    background-color: rgb(0, 200, 214);
+    color: rgb(196, 255, 255);
+    width: 300px;
+    height: 250px;
+    margin-left: 500px;
+    padding: 50px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+.box3{
+    background-color: rgb(58, 58, 58);
+    color: rgb(255, 255, 255);
+    width: 300px;
+    height: 250px;
+    margin-left: 500px;
+    padding: 50px;
+    font-family: "Asimovian", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+}
+.para1{
+    font-size: 16px
+}
+.para2{
+    font-size: 1em;
+}
+button{
+    background-color: aquamarine;
+}
